@@ -1,0 +1,19 @@
+{
+  "name": "vue-ecommerce-product-website",
+  "private": false,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A modern Vue e-commerce car accessories website with product archive, details, cart, checkout, and polished UX/UI design.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vitejs/plugin-vue": "latest",
+    "vite": "latest",
+    "vue": "latest",
+    "vue-router": "latest"
+  },
+  "devDependencies": {}
+}
